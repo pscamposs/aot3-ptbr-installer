@@ -1,0 +1,64 @@
+<Grid xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml" Background="#181919" TextOptions.TextFormattingMode="Display" UseLayoutRounding="True">
+<Grid.Resources>
+ <Style TargetType="TextBlock">
+  <Setter Property="Foreground" Value="#F6F2EA"/><Setter Property="FontSize" Value="14"/><Setter Property="TextWrapping" Value="Wrap"/>
+ </Style>
+ <Style TargetType="Button">
+  <Setter Property="Background" Value="#2A2A29"/><Setter Property="Foreground" Value="#FFF9F0"/><Setter Property="FontWeight" Value="SemiBold"/>
+  <Setter Property="Padding" Value="18,0"/><Setter Property="Height" Value="42"/><Setter Property="Cursor" Value="Hand"/>
+  <Setter Property="FontSize" Value="14"/><Setter Property="BorderBrush" Value="#53524E"/>
+  <Setter Property="Template"><Setter.Value>
+   <ControlTemplate TargetType="Button">
+    <Border Name="frame" Background="{TemplateBinding Background}" BorderBrush="{TemplateBinding BorderBrush}" BorderThickness="1" CornerRadius="4" Padding="{TemplateBinding Padding}">
+     <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center" RecognizesAccessKey="True"/>
+    </Border>
+    <ControlTemplate.Triggers>
+     <Trigger Property="IsMouseOver" Value="True"><Setter TargetName="frame" Property="BorderBrush" Value="#FFDDB7"/></Trigger>
+     <Trigger Property="IsKeyboardFocused" Value="True"><Setter TargetName="frame" Property="BorderBrush" Value="White"/><Setter TargetName="frame" Property="BorderThickness" Value="2"/></Trigger>
+     <Trigger Property="IsPressed" Value="True"><Setter TargetName="frame" Property="Opacity" Value="0.75"/></Trigger>
+     <Trigger Property="IsEnabled" Value="False"><Setter TargetName="frame" Property="Opacity" Value="0.5"/></Trigger>
+    </ControlTemplate.Triggers>
+   </ControlTemplate>
+  </Setter.Value></Setter>
+ </Style>
+</Grid.Resources>
+<Grid.RowDefinitions><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/><RowDefinition Height="Auto"/></Grid.RowDefinitions>
+<Grid Name="Hero" Height="222" ClipToBounds="True">
+ <Image Name="Art" Stretch="UniformToFill" RenderOptions.BitmapScalingMode="HighQuality"/>
+ <Rectangle Name="Shade"><Rectangle.Fill><LinearGradientBrush StartPoint="0,0" EndPoint="1,0"><GradientStop Color="#E0090909" Offset="0"/><GradientStop Color="#99090909" Offset=".34"/><GradientStop Color="#00090909" Offset=".65"/></LinearGradientBrush></Rectangle.Fill></Rectangle>
+ <StackPanel VerticalAlignment="Center" Margin="32,0">
+  <StackPanel Orientation="Horizontal">
+   <Rectangle Width="22" Height="2" Fill="#FF784A" Margin="0,1,10,0"/>
+   <TextBlock FontSize="12" FontWeight="Bold" Foreground="#FFB18B" Text="T R A D U Ç Ã O   •   P T - B R"/>
+  </StackPanel>
+  <TextBlock Name="Title" FontFamily="Impact" FontSize="46" Margin="0,6,0,2" Text="ATTACK ON TITAN 3"/>
+  <TextBlock Name="Version" Foreground="#E7D9C9" FontSize="14"/>
+ </StackPanel>
+</Grid>
+<StackPanel Grid.Row="1" Name="Body" Margin="32,24,32,24">
+ <TextBlock Text="Pasta do jogo" FontWeight="SemiBold" FontSize="19"/>
+ <TextBlock Foreground="#CEC9C3" Margin="0,4,0,14" Text="Selecione a pasta onde está o arquivo AOT3.exe."/>
+ <DockPanel>
+  <Button Name="Pick" DockPanel.Dock="Right" Margin="8,0,0,0" Padding="14,0" Content="_Procurar…"/>
+  <TextBox Name="Folder" AutomationProperties.Name="Pasta do jogo" VerticalContentAlignment="Center" Foreground="#F4F1ED" Background="#101111" BorderBrush="#53524E" BorderThickness="1" Padding="10,0" FontSize="14" CaretBrush="White" SelectionBrush="#C64F2A"/>
+ </DockPanel>
+ <TextBlock Name="Status" Margin="0,10,0,0" FontWeight="SemiBold" Foreground="#A8D6B0" AutomationProperties.Name="Estado da instalação"/>
+ <ProgressBar Name="Progress" Visibility="Collapsed" Height="5" Margin="0,14,0,0" Background="#373736" Foreground="#F47D50" BorderThickness="0"/>
+ <Border Margin="0,20,0,0" BorderBrush="#383836" BorderThickness="0,1,0,0" Padding="0,18,0,0">
+  <DockPanel>
+   <Path Data="M 11,1 L 20,5 L 20,11 Q 20,18 11,22 Q 2,18 2,11 L 2,5 Z M 6,11 L 10,15 L 16,8" Stroke="#EDA579" StrokeThickness="1.7" VerticalAlignment="Top" Margin="0,1,12,0"/>
+   <StackPanel>
+    <TextBlock Name="HintTitle" Text="Backup automático" FontWeight="SemiBold" FontSize="15"/>
+    <TextBlock Name="Hint" Foreground="#C8C6C2" Margin="0,4,0,0" Text="Os originais serão salvos antes da instalação. Para restaurá-los, abra este instalador novamente."/>
+   </StackPanel>
+  </DockPanel>
+ </Border>
+</StackPanel>
+<Border Grid.Row="2" BorderThickness="0,1,0,0" BorderBrush="#393836" Background="#131414" Padding="24,16">
+ <DockPanel>
+  <Button Name="Action" DockPanel.Dock="Right" Background="#FD8452" Foreground="#1A100C" BorderBrush="#FD8452" IsDefault="True" Content="_Instalar tradução"/>
+  <Button Name="Back" DockPanel.Dock="Left" HorizontalAlignment="Left" Content="_Fechar"/>
+ </DockPanel>
+</Border>
+</Grid>
+

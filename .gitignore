@@ -1,0 +1,6 @@
+Distribuicao/
+originais/
+instalador/build/*
+!instalador/build/patch.gz
+*.exe
+*.arc

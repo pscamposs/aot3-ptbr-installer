@@ -1,0 +1,17 @@
+Attack on Titan 3 | Tradução PT-BR 1.0.0
+Avisos legais e créditos
+
+Este projeto de fãs é independente e não oficial. Não há vínculo, patrocínio ou aprovação declarada pelos titulares do jogo ou da obra original.
+
+Créditos conforme a tela de abertura do jogo
+© Hajime Isayama, KODANSHA / “ATTACK ON TITAN” The Final Season Production Committee.
+© 2026 KOEI TECMO GAMES CO., LTD.
+
+Os personagens, marcas, textos originais e demais recursos do jogo pertencem aos respectivos titulares. A tradução foi produzida com auxílio de IA e revisão parcial. Podem ocorrer erros de tradução, de contexto e de exibição.
+
+A edição manual contém cópias modificadas de data1.arc e data4.arc, incluindo dados originais do jogo. Para usá-la, é necessário ter uma cópia legítima e compatível do jogo. Este aviso não concede autorização para redistribuir conteúdo de terceiros. Confira as permissões aplicáveis antes de compartilhar os arquivos.
+
+Faça uma cópia de segurança dos dois arquivos originais antes de instalar. A edição manual não cria backup automático. Não use as duas modalidades de instalação ao mesmo tempo.
+
+Créditos técnicos
+As ferramentas de preparação da tradução incluem trabalho dos AOT3 Russian Localization Contributors. A licença MIT reproduzida em LICENCA-formato.txt refere-se ao código abrangido por essa licença e não aos arquivos do jogo.
